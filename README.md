@@ -1,4 +1,8 @@
-# نظام إدارة صالة الألعاب
+# نظام إدارة صالة الألعاب 🎮
+
+[![GitHub Pages](https://img.shields.io/badge/deployment-GitHub%20Pages-blue)](https://github.com)
+[![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?logo=vite)](https://vitejs.dev)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://reactjs.org)
 
 نظام إدارة شامل لصالّة ألعاب يحتوي على:
 - إدارة الأجهزة (إضافة، تعديل، حذف)
@@ -64,3 +68,58 @@ VITE v6.2.0  ready in 500 ms
 - تغيير حالة الأجهزة (متاح، مشغول، صيانة)
 - إدارة كلمات المرور
 - تعديل التسميات
+
+---
+
+## 📤 النشر على GitHub Pages
+
+### تشغيل سريع:
+```bash
+# 1. اعمل Fork للمستودع
+git clone https://github.com/YOUR-USERNAME/gaming-lounge-system.git
+
+# 2. انتقل للمجلد
+cd gaming-lounge-system
+
+# 3. ثبت المكتبات
+npm install
+
+# 4. شغّل المشروع
+npm run dev
+```
+
+### النشر على GitHub Pages:
+1. قم بإنشاء مستودع على GitHub
+2. عدل `vite.config.ts` وغيّر اسم المستودع في السطر 9
+3. قم برفع المشروع:
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/YOUR-USERNAME/gaming-lounge-system.git
+git push -u origin main
+```
+4. اذهب إلى Settings → Pages → اختر "GitHub Actions"
+5. انتظر حتى يتم البناء والنشر
+
+📖 **للمزيد من التفاصيل**: اقرأ [DEPLOY.md](DEPLOY.md)
+
+---
+
+## 🛠️ التطوير
+
+### تجميع المشروع للإنتاج:
+```bash
+npm run build
+```
+
+### معاينة الـ build:
+```bash
+npm run preview
+```
+
+---
+
+## 📝 الترخيص
+
+هذا المشروع متاح للاستخدام والتعديل بحرية.

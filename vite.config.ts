@@ -5,6 +5,8 @@ import { fileURLToPath, URL } from 'node:url';
 export default defineConfig(({ mode }) => {
     const env = loadEnv(mode, '.', '');
     return {
+      // GitHub Pages config - استخدم اسم المستودع الخاص بك
+      base: process.env.NODE_ENV === 'production' ? '/gaming-lounge-system/' : '/',
       server: {
         port: 3000,
         host: '0.0.0.0',
